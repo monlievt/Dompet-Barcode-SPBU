@@ -1,3 +1,7 @@
+---
+title: Kebijakan Privasi
+permalink: /privacy/
+---
 # Kebijakan Privasi — Dompet Barcode Subsidi Tepat
 
 **Terakhir diperbarui: 29 November 2026**
