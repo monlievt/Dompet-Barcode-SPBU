@@ -2,11 +2,11 @@
 title: Syarat & Ketentuan
 permalink: /terms/
 ---
-# Syarat & Ketentuan — Dompet Barcode Subsidi Tepat
+# Syarat & Ketentuan — Dompet Barcode SPBU
 
 **Terakhir diperbarui: 29 November 2026**
 
-Dengan memakai aplikasi **Dompet Barcode Subsidi Tepat** ("Aplikasi"), kamu menyetujui syarat berikut. Kalau tidak setuju, mohon jangan gunakan Aplikasi.
+Dengan memakai aplikasi **Dompet Barcode SPBU** ("Aplikasi"), kamu menyetujui syarat berikut. Kalau tidak setuju, mohon jangan gunakan Aplikasi.
 
 ## 1. Tentang Aplikasi
 Aplikasi ini adalah alat bantu pribadi untuk menyimpan dan menampilkan QR/barcode yang kamu masukkan sendiri, serta mencatat pengisian BBM secara lokal. Aplikasi dibuat dan dikelola oleh pihak independen, tidak berafiliasi, disponsori, atau disetujui oleh PT Pertamina (Persero), MyPertamina, maupun instansi pemerintah mana pun.
@@ -17,8 +17,8 @@ Nama, logo, dan merek Pertamina serta MyPertamina adalah milik pemiliknya masing
 ## 3. Cara Kerja dan Batasan
 Aplikasi hanya menyimpan dan menampilkan QR apa adanya. Aplikasi tidak memeriksa keabsahan, kuota, atau status QR, dan tidak menjamin QR diterima oleh mesin atau petugas SPBU. Untuk status dan kuota, gunakan layanan resmi MyPertamina.
 
-## 4. Penyimpanan Data dan Iklan
-Data QR, kendaraan, catatan BBM, dan foto yang kamu simpan hanya tersimpan di perangkatmu dan tidak dikirim ke server kami. Karena itu, kami tidak dapat melihat, mengambil, ataupun memulihkan datamu. Aplikasi menampilkan iklan melalui layanan **Google AdMob** saat terhubung internet, tanpa membagikan data QR maupun kendaraanmu kepada pengiklan.
+## 4. Penyimpanan Data, Iklan, dan Diagnostik
+Data QR, kendaraan, catatan BBM, dan foto yang kamu simpan hanya tersimpan di perangkatmu dan tidak dikirim ke server kami. Karena itu, kami tidak dapat melihat, mengambil, ataupun memulihkan datamu. Saat terhubung internet, Aplikasi menggunakan **Google AdMob** untuk menayangkan iklan serta **Firebase Analytics** dan **Firebase Crashlytics** untuk analisis penggunaan fitur secara anonim dan pelaporan gangguan teknis (crash), tanpa pernah membagikan data QR, plat nomor, maupun catatan BBM kamu.
 
 ## 5. Cadangan dan Kehilangan Data
 Data dapat hilang jika Aplikasi dihapus, perangkat direset, rusak, hilang, atau diganti tanpa cadangan. Kamu bertanggung jawab membuat cadangan lewat fitur **Cadangkan**. Berkas cadangan dilindungi kata sandi dengan enkripsi **AES-256-GCM**. Simpan berkas dan kata sandimu dengan aman karena kami tidak dapat memulihkan kata sandi yang lupa.
