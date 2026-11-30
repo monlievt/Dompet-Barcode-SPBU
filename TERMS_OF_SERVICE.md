@@ -1,3 +1,7 @@
+---
+title: Syarat & Ketentuan
+permalink: /terms/
+---
 # Syarat & Ketentuan — Dompet Barcode Subsidi Tepat
 
 **Terakhir diperbarui: 29 November 2026**
