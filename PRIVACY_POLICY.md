@@ -2,11 +2,11 @@
 title: Kebijakan Privasi
 permalink: /privacy/
 ---
-# Kebijakan Privasi — Dompet Barcode Subsidi Tepat
+# Kebijakan Privasi — Dompet Barcode SPBU
 
 **Terakhir diperbarui: 29 November 2026**
 
-Kebijakan ini menjelaskan bagaimana **Dompet Barcode Subsidi Tepat** ("Aplikasi") menangani datamu. Singkatnya: data QR dan kendaraanmu tetap di HP kamu.
+Kebijakan ini menjelaskan bagaimana **Dompet Barcode SPBU** ("Aplikasi") menangani datamu. Singkatnya: data QR dan kendaraanmu tetap di HP kamu.
 
 ## 1. Data yang Disimpan di Aplikasi
 Aplikasi menyimpan QR/barcode yang kamu masukkan sendiri, beserta data pendukung seperti nama kendaraan, plat nomor, jenis BBM, merk/warna, catatan pengisian BBM, serta foto kendaraan atau struk bila kamu menambahkannya. Aplikasi juga menyimpan pengaturan lokal seperti tema tampilan, harga acuan BBM, dan status persetujuan Syarat & Ketentuan.
@@ -14,10 +14,14 @@ Aplikasi menyimpan QR/barcode yang kamu masukkan sendiri, beserta data pendukung
 ## 2. Di Mana Data Disimpan
 Semua data QR, kendaraan, catatan BBM, dan foto disimpan hanya di penyimpanan internal perangkatmu dalam database terenkripsi **AES-256 (SQLCipher)**. Kami tidak punya server untuk menampung data pengguna, sehingga kami tidak dapat melihat, mengakses, atau memulihkan datamu.
 
-## 3. Data Pribadi yang Tidak Kami Kumpulkan & Layanan Iklan
+## 3. Data Pribadi yang Tidak Kami Kumpulkan, Iklan, dan Analitik/Diagnostik
 Kami tidak meminta akun, login, nama lengkap, nomor telepon, email, atau lokasi GPS.
 
-Untuk mendukung pengembangan aplikasi gratis, Aplikasi menggunakan SDK **Google AdMob** untuk menayangkan iklan saat perangkat terhubung ke internet. Google AdMob dapat memproses informasi teknis perangkat (seperti ID iklan perangkat, alamat IP, dan interaksi iklan) sesuai [Kebijakan Privasi Google](https://policies.google.com/privacy). **Data QR, plat nomor, catatan BBM, dan fotomu tidak pernah dikirim ke Google AdMob.**
+Saat perangkat terhubung ke internet, Aplikasi menggunakan layanan pihak ketiga dari Google berikut:
+- **Google AdMob:** untuk menayangkan iklan guna mendukung pengembangan aplikasi gratis. Google AdMob dapat memproses informasi teknis perangkat (seperti ID iklan perangkat, alamat IP, dan interaksi iklan) sesuai [Kebijakan Privasi Google](https://policies.google.com/privacy).
+- **Firebase Analytics & Firebase Crashlytics:** untuk mencatat statistik penggunaan fitur secara agregat/anonim (misalnya fitur yang sering dipakai) dan laporan gangguan teknis (crash log, model perangkat, versi Android) agar kami dapat memperbaiki bug lebih cepat.
+
+**Data QR, plat nomor, nama kendaraan, catatan BBM, dan fotomu TIDAK PERNAH dikirim ke Google AdMob, Firebase Analytics, maupun Firebase Crashlytics.**
 
 ## 4. Izin Perangkat
 Aplikasi hanya meminta izin yang dibutuhkan, dan hanya dipakai untuk fitur yang kamu jalankan sendiri:
